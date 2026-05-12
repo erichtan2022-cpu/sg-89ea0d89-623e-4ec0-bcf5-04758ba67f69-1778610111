@@ -1,4 +1,4 @@
-<![CDATA[import { createContext, useContext, useState, useEffect, ReactNode } from "react";
+import { createContext, useContext, useState, useEffect, ReactNode } from "react";
 
 type Language = "id" | "en";
 
@@ -494,4 +494,3 @@ const translations: Record<Language, Record<string, string>> = {
     "common.learnMore": "Learn More",
   },
 };
-</file_contents>
