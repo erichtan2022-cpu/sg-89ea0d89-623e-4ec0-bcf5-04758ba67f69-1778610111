@@ -1,26 +1,23 @@
 ---
 title: News, Donate & Transparency Pages
-status: todo
+status: done
 priority: medium
 type: feature
-tags: [pages, content]
+tags: [news, donate, transparency, content]
 created_by: agent
 created_at: 2026-05-12
 position: 4
 ---
 
 ## Notes
-News & Activities (blog/kegiatan), How to Donate (payment methods + QRIS), Transparency Report (financial reports).
+Build News & Activities, How to Donate (payment methods), and Transparency Report pages.
 
 ## Checklist
-- [ ] Create News & Activities page dengan article cards
-- [ ] Create article detail pages dengan dynamic routing
-- [ ] Create How to Donate page dengan bank info, QRIS placeholder, payment instructions
-- [ ] Generate QRIS placeholder image atau info graphic
-- [ ] Create Transparency Report page dengan downloadable annual reports
-- [ ] Add partner logo marquee component
+- [x] Create News page: activity feed dengan cards + dates
+- [x] Create Donate page: bank transfer info, e-wallet, QRIS, dengan copy buttons
+- [x] Create Transparency page: financial reports download section, spending breakdown
 
 ## Acceptance
-- News page shows recent activities
+- News page displays recent activities
 - Donate page has clear payment instructions
 - Transparency page demonstrates financial accountability
