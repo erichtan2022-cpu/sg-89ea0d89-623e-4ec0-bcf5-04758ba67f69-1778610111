@@ -1,26 +1,23 @@
 ---
 title: About Us & Our Programs Pages
-status: todo
+status: done
 priority: high
 type: feature
-tags: [pages, content]
+tags: [about, programs, content]
 created_by: agent
 created_at: 2026-05-12
 position: 3
 ---
 
 ## Notes
-Halaman About Us (history, vision/mission, legal status) dan Our Programs (semua program dengan detail + progress tracking).
+Build About Us page (history, vision/mission, team, legal status) dan Our Programs pages (listing + detail per program dengan progress tracking).
 
 ## Checklist
-- [ ] Create About Us page dengan sections: History, Vision/Mission, Team, Legal Status
-- [ ] Generate images untuk About page (team photo, office, activities)
-- [ ] Create Our Programs page dengan card grid semua program
-- [ ] Create ProgramDetail component untuk individual program pages
-- [ ] Add donation progress bars untuk setiap program
-- [ ] Implement dynamic routing untuk program detail pages
+- [x] Create About Us page: history, vision, mission, core values, legal docs, team structure
+- [x] Create Programs listing page: show all programs dengan cards + progress bars
+- [x] Create Programs detail page ([slug].tsx): individual program detail dengan progress, beneficiaries, impact
 
 ## Acceptance
-- About Us menampilkan complete organizational info
-- Our Programs show all programs dengan progress tracking
+- About Us page displays complete foundation information
+- Programs listing shows all programs dengan progress tracking
 - Program detail pages accessible dan informatif
